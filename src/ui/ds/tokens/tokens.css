@@ -1,0 +1,141 @@
+:root {
+  --ds-palette-white: #ffffff;
+  --ds-palette-slate-50: #f8fafc;
+  --ds-palette-slate-100: #f1f5f9;
+  --ds-palette-slate-200: #e2e8f0;
+  --ds-palette-slate-400: #94a3b8;
+  --ds-palette-slate-500: #64748b;
+  --ds-palette-slate-700: #334155;
+  --ds-palette-slate-800: #1e293b;
+  --ds-palette-slate-900: #0f172a;
+  --ds-palette-slate-950: #020617;
+  --ds-palette-blue-100: #dbeafe;
+  --ds-palette-blue-300: #93c5fd;
+  --ds-palette-blue-400: #60a5fa;
+  --ds-palette-blue-600: #2563eb;
+  --ds-palette-blue-700: #1d4ed8;
+  --ds-palette-blue-900: #1e3a8a;
+  --ds-palette-green-100: #dcfce7;
+  --ds-palette-green-400: #4ade80;
+  --ds-palette-green-700: #15803d;
+  --ds-palette-green-900: #14532d;
+  --ds-palette-red-100: #fee2e2;
+  --ds-palette-red-400: #f87171;
+  --ds-palette-red-600: #dc2626;
+  --ds-palette-red-900: #7f1d1d;
+  --ds-palette-amber-100: #fef3c7;
+  --ds-palette-amber-400: #fbbf24;
+  --ds-palette-amber-600: #d97706;
+  --ds-palette-amber-900: #78350f;
+
+  --ds-canvas: var(--ds-palette-slate-100);
+  --ds-surface: var(--ds-palette-white);
+  --ds-surface-muted: var(--ds-palette-slate-50);
+  --ds-border: var(--ds-palette-slate-200);
+  --ds-fg: var(--ds-palette-slate-900);
+  --ds-muted: var(--ds-palette-slate-500);
+  --ds-primary: var(--ds-palette-blue-600);
+  --ds-primary-hover: var(--ds-palette-blue-700);
+  --ds-primary-soft: var(--ds-palette-blue-100);
+  --ds-on-primary: var(--ds-palette-white);
+  --ds-danger: var(--ds-palette-red-600);
+  --ds-danger-soft: var(--ds-palette-red-100);
+  --ds-success: var(--ds-palette-green-700);
+  --ds-success-soft: var(--ds-palette-green-100);
+  --ds-warning: var(--ds-palette-amber-600);
+  --ds-warning-soft: var(--ds-palette-amber-100);
+}
+
+.dark {
+  --ds-canvas: var(--ds-palette-slate-950);
+  --ds-surface: var(--ds-palette-slate-900);
+  --ds-surface-muted: var(--ds-palette-slate-800);
+  --ds-border: var(--ds-palette-slate-700);
+  --ds-fg: var(--ds-palette-slate-100);
+  --ds-muted: var(--ds-palette-slate-400);
+  --ds-primary: var(--ds-palette-blue-400);
+  --ds-primary-hover: var(--ds-palette-blue-300);
+  --ds-primary-soft: var(--ds-palette-blue-900);
+  --ds-on-primary: var(--ds-palette-slate-950);
+  --ds-danger: var(--ds-palette-red-400);
+  --ds-danger-soft: var(--ds-palette-red-900);
+  --ds-success: var(--ds-palette-green-400);
+  --ds-success-soft: var(--ds-palette-green-900);
+  --ds-warning: var(--ds-palette-amber-400);
+  --ds-warning-soft: var(--ds-palette-amber-900);
+}
+
+@theme static {
+  --color-*: initial;
+  --spacing-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --text-*: initial;
+
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.75rem;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.75rem;
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: 2rem;
+  --text-3xl: 1.875rem;
+  --text-3xl--line-height: 2.25rem;
+
+  --spacing-none: 0;
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-switch-w: 2.75rem;
+  --spacing-chart: 20rem;
+  --spacing-scroll: 32rem;
+  --spacing-list: 18rem;
+
+  --container-page: 72rem;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.08);
+  --shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.15);
+}
+
+@theme inline {
+  --color-transparent: transparent;
+  --color-canvas: var(--ds-canvas);
+  --color-surface: var(--ds-surface);
+  --color-surface-muted: var(--ds-surface-muted);
+  --color-border: var(--ds-border);
+  --color-fg: var(--ds-fg);
+  --color-muted: var(--ds-muted);
+  --color-primary: var(--ds-primary);
+  --color-primary-hover: var(--ds-primary-hover);
+  --color-primary-soft: var(--ds-primary-soft);
+  --color-on-primary: var(--ds-on-primary);
+  --color-danger: var(--ds-danger);
+  --color-danger-soft: var(--ds-danger-soft);
+  --color-success: var(--ds-success);
+  --color-success-soft: var(--ds-success-soft);
+  --color-warning: var(--ds-warning);
+  --color-warning-soft: var(--ds-warning-soft);
+}
+
+@layer base {
+  body {
+    background-color: var(--ds-canvas);
+    color: var(--ds-fg);
+    font-family: var(--font-sans);
+  }
+}
